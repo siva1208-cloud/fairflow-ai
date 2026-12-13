@@ -1,5 +1,5 @@
 """Rules-based recommendations (brief Week 6, step 1). Each rule cites the numbers it rests on."""
-from .affordability import cai, supported_anchor_price
+from affordability import cai, supported_anchor_price
 
 
 def recommendations(metrics, raw, ref, sim=None, max_items=5):

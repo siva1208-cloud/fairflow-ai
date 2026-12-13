@@ -2,12 +2,12 @@ from dataclasses import asdict
 
 import streamlit as st
 
-from fairflow.model import metric_dict
-from fairflow.recommend import recommendations
-from fairflow.report import client_page_markdown, markdown_to_pdf, pricing_plan_pdf
-from fairflow.simulator import simulate
-from fairflow.strategies import sliding_scale
-from fairflow.ui import context, default_scenario, get_model, ref
+from model import metric_dict
+from recommend import recommendations
+from report import client_page_markdown, markdown_to_pdf, pricing_plan_pdf
+from simulator import simulate
+from strategies import sliding_scale
+from ui import context, default_scenario, get_model, ref
 
 st.title("Client page and Pricing Plan")
 st.markdown("Built from the plan on the **Simulator** page. The client page is what you publish for your students; "

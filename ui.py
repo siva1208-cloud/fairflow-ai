@@ -4,9 +4,9 @@ import zipfile
 
 import streamlit as st
 
-from .model import COLUMNS, baseline, make_demo, metric_dict, validate
-from .simulator import Scenario
-from .strategies import Context, survey_shares
+from model import COLUMNS, baseline, make_demo, metric_dict, validate
+from simulator import Scenario
+from strategies import Context, survey_shares
 
 TAG_COLOR = {"Observed": "green", "Derived": "blue", "Assumed": "orange"}
 
@@ -87,7 +87,7 @@ def default_scenario(clean, raw):
     plan = st.session_state.get("plan")
     if plan is not None:
         return plan
-    from .affordability import supported_anchor_price
+    from affordability import supported_anchor_price
     r = ref()
     p = raw["p"]
     sv = survey_shares(clean.get("client_survey"))

@@ -4,9 +4,9 @@ import numpy as np
 import plotly.graph_objects as go
 import streamlit as st
 
-from fairflow.affordability import cai
-from fairflow.simulator import Scenario, expected_earnings, lowest_supported_price, max_subsidized_seats, simulate
-from fairflow.ui import badge, default_scenario, get_model, ref
+from affordability import cai
+from simulator import Scenario, expected_earnings, lowest_supported_price, max_subsidized_seats, simulate
+from ui import badge, default_scenario, get_model, ref
 
 st.title("Equity and Sustainability Simulator")
 st.markdown("Move any slider. Three things move together: **your earnings**, **how affordable your classes are**, "

@@ -1,8 +1,8 @@
 import plotly.graph_objects as go
 import streamlit as st
 
-from fairflow.model import OPTIONAL_FILES, REQUIRED_FILES, baseline, metric_dict, read_upload, validate
-from fairflow.ui import badge, load_demo, metric_grid, ref, templates_zip
+from model import OPTIONAL_FILES, REQUIRED_FILES, baseline, metric_dict, read_upload, validate
+from ui import badge, load_demo, metric_grid, ref, templates_zip
 
 st.title("FairFlow AI")
 st.markdown("**See what you really earn, and price your classes so you can stay in the work without pricing out "

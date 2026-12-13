@@ -4,7 +4,7 @@ from dataclasses import dataclass, field
 
 import numpy as np
 
-from .affordability import cai
+from affordability import cai
 
 
 @dataclass

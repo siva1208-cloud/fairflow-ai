@@ -1,9 +1,9 @@
 import streamlit as st
 
-from fairflow.model import metric_dict
-from fairflow.recommend import recommendations
-from fairflow.simulator import simulate
-from fairflow.ui import default_scenario, get_model, ref
+from model import metric_dict
+from recommend import recommendations
+from simulator import simulate
+from ui import default_scenario, get_model, ref
 
 st.title("Recommendations")
 st.markdown("Plain-language suggestions. Each one names the numbers it rests on. "

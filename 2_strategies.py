@@ -2,8 +2,8 @@ import pandas as pd
 import plotly.express as px
 import streamlit as st
 
-from fairflow import strategies as S
-from fairflow.ui import badge, context, default_scenario, get_model
+import strategies as S
+from ui import badge, context, default_scenario, get_model
 
 st.title("Pricing strategies")
 st.markdown("Four ways to widen access. Each one shows what it does to your earnings, how affordable your classes "
