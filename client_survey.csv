@@ -1,0 +1,4 @@
+response_id,zip,household_size,income_band,classes_per_month_now,max_comfortable_price_per_class_usd,would_use_sliding_scale,likely_tier,interest_in_sponsoring,biggest_barrier,preferred_language,comments
+R001,60623,4,25k_50k,4,18.0,unsure,community,N,price,Spanish,
+R002,60609,3,25k_50k,4,15.0,unsure,community,N,schedule,Spanish,
+R003,60609,3,over_100k,7,23.0,Y,supported,N,schedule,English,

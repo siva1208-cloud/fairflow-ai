@@ -1,0 +1,4 @@
+class_id,client_code,price_tier,price_paid_usd,first_visit
+C0001,M048,pack,17.0,Y
+C0001,M066,drop_in,22.0,Y
+C0001,M005,drop_in,22.0,Y

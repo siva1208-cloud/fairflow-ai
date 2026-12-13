@@ -1,0 +1,4 @@
+class_id,date,start_time,duration_min,format,location,delivery,capacity,attended,no_shows,space_cost_usd
+C0001,2025-10-01,18:30,60,vinyasa,Pilsen community room,in_person,18,9,2,70
+C0002,2025-10-02,18:30,60,mat_pilates,Bridgeport studio,in_person,14,5,1,55
+C0003,2025-10-04,09:00,60,hatha,Pilsen community room,in_person,18,7,1,70
