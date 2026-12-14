@@ -33,14 +33,19 @@ def sidebar_reference():
     with st.sidebar:
         st.markdown("### Reference values")
         st.caption("These come from public sources, not your files, so they are tagged Assumed. "
-                   "Replace the placeholders with the figures for your county and ZIP.")
+                   "Defaults are for the demo teacher in Cook County, IL (ZIP 60608). Change them to your own.")
         st.number_input("Living wage, $/hour (MIT Living Wage Calculator, 1 adult, your county)",
-                        min_value=5.0, value=25.0, step=0.5, key="ref_lw")
+                        min_value=5.0, value=25.44, step=0.5, key="ref_lw",
+                        help="Cook County, IL, 1 adult, 0 children: $25.44. Source: MIT Living Wage Calculator, "
+                             "livingwage.mit.edu/counties/17031, data updated Feb 15, 2026.")
         st.number_input("Median household income in your ZIP, $/year (Census ACS table B19013)",
-                        min_value=10000, value=60000, step=1000, key="ref_inc")
+                        min_value=10000, value=73366, step=1000, key="ref_inc",
+                        help="ZIP 60608 (Pilsen / Bridgeport), Chicago: $73,366. Source: U.S. Census Bureau, "
+                             "ACS 2020-2024 5-year estimates, table B19013.")
         st.number_input("HHS poverty guideline, household of 3, $/year",
-                        min_value=10000, value=26650, step=100, key="ref_pg",
-                        help="2025 guideline for the 48 contiguous states. Update to the current year.")
+                        min_value=10000, value=27320, step=100, key="ref_pg",
+                        help="2026 HHS poverty guideline, 48 contiguous states and DC, household of 3: $27,320. "
+                             "Source: aspe.hhs.gov/poverty-guidelines.")
         c1, c2 = st.columns(2)
         c1.number_input("Accessible up to %", 0.1, 10.0, 1.0, 0.1, key="ref_t1")
         c2.number_input("Stretch up to %", 0.2, 20.0, 2.5, 0.1, key="ref_t2")
@@ -52,8 +57,8 @@ def sidebar_reference():
 
 def ref():
     s = st.session_state
-    return dict(living_wage=s.get("ref_lw", 25.0), income=s.get("ref_inc", 60000),
-                poverty_3=s.get("ref_pg", 26650), thresholds=(s.get("ref_t1", 1.0), s.get("ref_t2", 2.5)))
+    return dict(living_wage=s.get("ref_lw", 25.44), income=s.get("ref_inc", 73366),
+                poverty_3=s.get("ref_pg", 27320), thresholds=(s.get("ref_t1", 1.0), s.get("ref_t2", 2.5)))
 
 
 def context():
